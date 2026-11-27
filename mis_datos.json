@@ -14185,6 +14185,12 @@
         "delegacion": "Gustavo A Madero",
         "lat": 19.4743819,
         "lon": -99.07855314
+},"Pozo_Martires_Tacubaya": {
+        "min": 0,
+        "max": 25,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.39684081,
+        "lon": -99.184797
 }
 
 
