@@ -13996,6 +13996,587 @@
         "delegacion": "Tlalpan",
         "lat": 19.30093977,
         "lon": -99.17875607
+},
+"MAR_MEDITERRANEO_Flujo": {
+        "min": 0,
+        "max": 25,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.45188535,
+        "lon": -99.17369989
+},
+"MAR_MEDITERRANEO_Presion": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.45188535,
+        "lon": -99.17369989
+},
+"Mar_Mediterraneo_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.45188535,
+        "lon": -99.17369989
+},
+"Marina_Nacional_4_Flujo": {
+        "min": 0,
+        "max": 25,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.4561356,
+        "lon": -99.18900545
+},
+"Marina_Nacional_4_Presion": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.4561356,
+        "lon": -99.18900545
+},
+"Marina_Nacional_4_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.4561356,
+        "lon": -99.18900545
+},
+"San_Felipe_Popotla_Flujo": {
+        "min": 0,
+        "max": 25,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.45555293,
+        "lon": -99.17528534
+},
+"San_Felipe_Popotla_Presion": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.45555293,
+        "lon": -99.17528534
+},
+"San_Felipe_Popotla_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.45555293,
+        "lon": -99.17528534
+},
+"Marina_Nacional_3_Flujo": {
+        "min": 0,
+        "max": 25,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.4503298,
+        "lon": -99.18403512
+},
+"Marina_Nacional_3_Presion": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.4503298,
+        "lon": -99.18403512
+},
+"Marina_Nacional_3_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.4503298,
+        "lon": -99.18403512
+},
+"Alameda_Tacubaya_Flujo": {
+        "min": 47,
+        "max": 50,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.40086228,
+        "lon": -99.18557239
+},
+"Alameda_Tacubaya_Presion": {
+        "min": 0,
+        "max": 1.9,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.40086228,
+        "lon": -99.18557239
+},
+"Alameda_Tacubaya_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.40086228,
+        "lon": -99.18557239
+},
+"Benjamin_Franklin_Flujo": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.40699415,
+        "lon": -99.18167189
+},
+"Benjamin_Franklin_Presion": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.40699415,
+        "lon": -99.18167189
+},
+"Benjamin_Franklin_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.40699415,
+        "lon": -99.18167189
+},
+"Campos_Eliseos_Flujo": {
+        "min": 0,
+        "max": 20.2,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.42831221,
+        "lon": -99.20019257
+},
+"Campos_Eliseos_Presion": {
+        "min": 0,
+        "max": 2,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.42831221,
+        "lon": -99.20019257
+},
+"Campos_Eliseos_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.42831221,
+        "lon": -99.20019257
+},
+"Irrigacion_Flujo": {
+        "min": 0,
+        "max": 33.5,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44402335,
+        "lon": -99.20773046
+},
+"Irrigacion_Presion": {
+        "min": 1,
+        "max": 3.1,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44402335,
+        "lon": -99.20773046
+},
+"Irrigacion_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44402335,
+        "lon": -99.20773046
+},
+"Viaducto_Flujo": {
+        "min": 0,
+        "max": 20,
+        "delegacion": "Coyoacan",
+        "lat": 19.34874213,
+        "lon": -99.17472348
+},
+"Viaducto_Presion": {
+        "min": 0,
+        "max": 1.4,
+        "delegacion": "Coyoacan",
+        "lat": 19.34874213,
+        "lon": -99.17472348
+},
+"Viaducto_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Coyoacan",
+        "lat": 19.34874213,
+        "lon": -99.17472348
+},
+"Casa_Amarilla_Flujo": {
+        "min": 40,
+        "max": 44,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.40638414,
+        "lon": -99.190027
+},
+"Casa_Amarilla_Presion": {
+        "min": 2,
+        "max": 3.3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.40638414,
+        "lon": -99.190027
+},
+"Casa_Amarilla_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.40638414,
+        "lon": -99.190027
+},
+"Pirulera_Flujo": {
+        "min": 0,
+        "max": 38.8,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44766367,
+        "lon": -99.20119962
+},
+"Pirulera_Presion": {
+        "min": 0,
+        "max": 2.3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44766367,
+        "lon": -99.20119962
+},
+"Pirulera_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44766367,
+        "lon": -99.20119962
+},
+"San_Joaquin_Tacuba_Flujo": {
+        "min": 0,
+        "max": 49.4,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.45288818,
+        "lon": -99.20831337
+},
+"San_Joaquin_Tacuba_Presion": {
+        "min": 0,
+        "max": 2.3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.45288818,
+        "lon": -99.20831337
+},
+"San_Joaquin_Tacuba_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.45288818,
+        "lon": -99.20831337
+},
+"Veronica_Nuevo_Flujo": {
+        "min": 59,
+        "max": 62.9,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.40360157,
+        "lon": -99.17762726
+},
+"Veronica_Nuevo_Presion": {
+        "min": 1,
+        "max": 3.2,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.40360157,
+        "lon": -99.17762726
+},
+"Veronica_Nuevo_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.40360157,
+        "lon": -99.17762726
+},
+"Cedros_y_Moliere_Flujo": {
+        "min": 0,
+        "max": 20,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.4344146,
+        "lon": -99.20166913
+},
+"Cedros_y_Moliere_Presion": {
+        "min": 0,
+        "max": 0.2,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.4344146,
+        "lon": -99.20166913
+},
+"Cedros_y_Moliere_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.4344146,
+        "lon": -99.20166913
+},
+"Chapultepec_y_Morales_Flujo": {
+        "min": 40,
+        "max": 44.7,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.43366085,
+        "lon": -99.18825545
+},
+"Chapultepec_y_Morales_Presion": {
+        "min": 0,
+        "max": 2.8,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.43366085,
+        "lon": -99.18825545
+},
+"Chapultepec_y_Morales_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.43366085,
+        "lon": -99.18825545
+},
+"Ciceron_Flujo": {
+        "min": 29,
+        "max": 32.3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.434365,
+        "lon": -99.20736491
+},
+"Ciceron_Presion": {
+        "min": 0,
+        "max": 1.9,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.434365,
+        "lon": -99.20736491
+},
+"Ciceron_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.434365,
+        "lon": -99.20736491
+},
+"La_Hormiga_Flujo": {
+        "min": 45,
+        "max": 50.1,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.41649782,
+        "lon": -99.1895311
+},
+"La_Hormiga_Presion": {
+        "min": 0,
+        "max": 4,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.41649782,
+        "lon": -99.1895311
+},
+"La_Hormiga_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.41649782,
+        "lon": -99.1895311
+},
+"Lago_Ginebra_Flujo": {
+        "min": 31,
+        "max": 36.7,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44515913,
+        "lon": -99.1940324
+},
+"Lago_Ginebra_Presion": {
+        "min": 0,
+        "max": 2.1,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44515913,
+        "lon": -99.1940324
+},
+"Lago_Ginebra_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44515913,
+        "lon": -99.1940324
+},
+"Legaria_Flujo": {
+        "min": 0,
+        "max": 58.2,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44985654,
+        "lon": -99.20403186
+},
+"Legaria_Presion": {
+        "min": 0,
+        "max": 2.4,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44985654,
+        "lon": -99.20403186
+},
+"Legaria_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44985654,
+        "lon": -99.20403186
+},
+"Molino_de_Rey_Flujo": {
+        "min": 0,
+        "max": 25,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.41635811,
+        "lon": -99.19347432
+},
+"Molino_de_Rey_Presion": {
+        "min": 0,
+        "max": 1.5,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.41635811,
+        "lon": -99.19347432
+},
+"Molino_de_Rey_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.41635811,
+        "lon": -99.19347432
+},
+"Chapultepec_7_Flujo": {
+        "min": 25,
+        "max": 30,
+        "delegacion": "Xochimilco",
+        "lat": 19.252361,
+        "lon": -99.131881
+},
+"Chapultepec_7_Presion": {
+        "min": 0,
+        "max": 4.8,
+        "delegacion": "Xochimilco",
+        "lat": 19.252361,
+        "lon": -99.131881
+},
+"Chapultepec_7_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Xochimilco",
+        "lat": 19.252361,
+        "lon": -99.131881
+},
+"Miguel_Aleman_Sanctorum_Flujo": {
+        "min": 0,
+        "max": 50.6,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.449142,
+        "lon": -99.211253
+},
+"Miguel_Aleman_Sanctorum_Presion": {
+        "min": 0,
+        "max": 3.4,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.449142,
+        "lon": -99.211253
+},
+"Miguel_Aleman_Sanctorum_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.449142,
+        "lon": -99.211253
+},
+"Rio_San_Joaquin_Flujo": {
+        "min": 0,
+        "max": 37.7,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44944132,
+        "lon": -99.21150052
+},
+"Rio_San_Joaquin_Presion": {
+        "min": 0,
+        "max": 3.4,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44944132,
+        "lon": -99.21150052
+},
+"Rio_San_Joaquin_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44944132,
+        "lon": -99.21150052
+},
+"Saleciano_Flujo": {
+        "min": 0,
+        "max": 133.5,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44693804,
+        "lon": -99.17778166
+},
+"Saleciano_Presion": {
+        "min": 0,
+        "max": 2,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44693804,
+        "lon": -99.17778166
+},
+"Saleciano_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44693804,
+        "lon": -99.17778166
+},
+"Tacuba_Flujo": {
+        "min": 28,
+        "max": 30.9,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.45883576,
+        "lon": -99.18835195
+},
+"Tacuba_Presion": {
+        "min": 0,
+        "max": 2.2,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.45883576,
+        "lon": -99.18835195
+},
+"Tacuba_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.45883576,
+        "lon": -99.18835195
+},
+"Marina_Nacional_1_Flujo": {
+        "min": 0,
+        "max": 14.6,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44101143,
+        "lon": -99.17635431
+},
+"Marina_Nacional_1_Presion": {
+        "min": 0,
+        "max": 2,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44101143,
+        "lon": -99.17635431
+},
+"Marina_Nacional_1_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44101143,
+        "lon": -99.17635431
+},
+"NAPOLES_Flujo": {
+        "min": 0,
+        "max": 52.1,
+        "delegacion": "Gustavo A Madero",
+        "lat": 19.4743819,
+        "lon": -99.07855314
+},
+"NAPOLES_Presion": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Gustavo A Madero",
+        "lat": 19.4743819,
+        "lon": -99.07855314
+},
+"Martires_Tacubaya_Flujo": {
+        "min": 0,
+        "max": 25,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.39684081,
+        "lon": -99.184797
+},
+"Martires_Tacubaya_Presion": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.39684081,
+        "lon": -99.184797
+},
+"Martires_Tacubaya_Bba": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.39684081,
+        "lon": -99.184797
 }
 
 
