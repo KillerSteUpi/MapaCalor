@@ -12487,6 +12487,643 @@
         "lat": 19.232574,
         "lon": -99.120068
 },
+"LUIS_DE_LA_ROSA_Y_RTNO_AV_DEL_TALLER": {
+        "min": 0.5,
+        "max": 1,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.4117,
+        "lon": -99.11216
+},
+"AV_DEL_TALLER_Y_GENARO_GARCIA": {
+        "min": 0.1,
+        "max": 0.7,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.41141,
+        "lon": -99.10104
+},
+"PLATON_SANCHEZ_Y_10_DE_DICIEMBRE": {
+        "min": 0.7,
+        "max": 1.2,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.40665,
+        "lon": -99.11633
+},
+"JOSE_MARIA_OLLOUQUI_Y_MIGUEL_LOPEZ_COTILLA": {
+        "min": 0.8,
+        "max": 1.7,
+        "delegacion": "Benito Juarez",
+        "lat": 19.36352,
+        "lon": -99.17071
+},
+"AGUSTIN_GONZALEZ_DE_COSSIO_Y_MATIAS_ROMERO": {
+        "min": 0.6,
+        "max": 0.8,
+        "delegacion": "Benito Juarez",
+        "lat": 19.38147,
+        "lon": -99.17196
+},
+"NTE_29_Y_OTE_170": {
+        "min": 0,
+        "max": 0.8,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.43368,
+        "lon": -99.09397
+},
+"AV_PASEO_DE_LA_REFORMA_Y_RIO_TAMESIS": {
+        "min": 0,
+        "max": 1.1,
+        "delegacion": "Cuahtemoc",
+        "lat": 19.43093,
+        "lon": -99.16036
+},
+"FUERTE_JUA_GRIEGO_Y_C8": {
+        "min": 0,
+        "max": 0.1,
+        "delegacion": "Gustavo A Madero",
+        "lat": 19.53836,
+        "lon": -99.13567
+},
+"OTE_7_Y_AV_CUCH_DEL_TESORO": {
+        "min": 0.2,
+        "max": 0.7,
+        "delegacion": "Gustavo A Madero",
+        "lat": 19.44954,
+        "lon": -99.05442
+},
+"EJE_CENTRAL_LAZARO_CARDENAS_Y_CHIMALPOPOCA": {
+        "min": 0,
+        "max": 1.5,
+        "delegacion": "Cuahtemoc",
+        "lat": 19.4223,
+        "lon": -99.14302
+},
+"TOLUCA_Y_C_BAJO": {
+        "min": 0.1,
+        "max": 1,
+        "delegacion": "Cuahtemoc",
+        "lat": 19.40515,
+        "lon": -99.1564
+},
+"C_ANAHUAC_Y_C_TEHUABTEPEC": {
+        "min": 0,
+        "max": 1.2,
+        "delegacion": "Cuahtemoc",
+        "lat": 19.40418,
+        "lon": -99.16667
+},
+"C_633_Y_AV_606A": {
+        "min": 0.1,
+        "max": 0.5,
+        "delegacion": "Gustavo A Madero",
+        "lat": 19.45732,
+        "lon": -99.0657
+},
+"HORTELANOS_Y_DECORADO": {
+        "min": 0,
+        "max": 0.6,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.44021,
+        "lon": -99.10893
+},
+"C_DEL_TANQUE_Y_PARQUE_NACIONAL": {
+        "min": 0,
+        "max": 1.1,
+        "delegacion": "Gustavo A Madero",
+        "lat": 19.53911,
+        "lon": -99.13458
+},
+"CAMINO_REAL_Y_PENA": {
+        "min": 0,
+        "max": 2.1,
+        "delegacion": "Gustavo A Madero",
+        "lat": 19.54465,
+        "lon": -99.12642
+},
+"CALZ_MAGDALENA_MIXHUACA_Y_NICOLAS_BRAVO": {
+        "min": 0.1,
+        "max": 0.7,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.41042,
+        "lon": -99.11986
+},
+"JUAN_FRANCISCO_Y_CJON_5_DE_MAYO": {
+        "min": 0.1,
+        "max": 0.6,
+        "delegacion": "Gustavo A Madero",
+        "lat": 19.47183,
+        "lon": -99.08355
+},
+"GERANIO_Y_NOPAL": {
+        "min": 0.1,
+        "max": 0.8,
+        "delegacion": "Cuahtemoc",
+        "lat": 19.45764,
+        "lon": -99.14979
+},
+"AV_MIGUEL_HIDALGO_CC_CALZ_GENERAL_ANAYA": {
+        "min": 0,
+        "max": 1.2,
+        "delegacion": "Coyoacan",
+        "lat": 19.35072,
+        "lon": -99.15558
+},
+"AV_REPUBLICA_Y_SARATOGA": {
+        "min": 0,
+        "max": 1.4,
+        "delegacion": "Benito Juarez",
+        "lat": 19.36425,
+        "lon": -99.15172
+},
+"GENARO_GARCIA_Y_RTNO_11_DE_GENARO_GARCIA": {
+        "min": 0.1,
+        "max": 0.6,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.41641,
+        "lon": -99.10774
+},
+"CAM_A_SAN_JUAN_DE_ARAGON_Y_PUERTO_PROGRESO": {
+        "min": 0,
+        "max": 0.6,
+        "delegacion": "Gustavo A Madero",
+        "lat": 19.47409,
+        "lon": -99.08333
+},
+"AV_RICARDO_FLORES_MAGON_Y_C_ALLENDE": {
+        "min": 0,
+        "max": 0.9,
+        "delegacion": "Cuahtemoc",
+        "lat": 19.44889,
+        "lon": -99.13647
+},
+"CONCHA_Y_OSTRA": {
+        "min": 0.5,
+        "max": 1,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.42668,
+        "lon": -99.06905
+},
+"PROL_LUCAS_ALEMAN_Y_CURCUPE": {
+        "min": 0.5,
+        "max": 1,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.41878,
+        "lon": -99.11711
+},
+"LEONARDO_DA_VINCI_Y_ANDREA_DEL_CASTAGNO": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Benito Juarez",
+        "lat": 19.38353,
+        "lon": -99.19004
+},
+"C_4_Y_PRIMERA_DE_MAYO": {
+        "min": 0,
+        "max": 2.1,
+        "delegacion": "Benito Juarez",
+        "lat": 19.39115,
+        "lon": -99.18705
+},
+"MIGUEL_Y_MURILLO": {
+        "min": 1.3,
+        "max": 1.9,
+        "delegacion": "Benito Juarez",
+        "lat": 19.37933,
+        "lon": -99.18835
+},
+"MERCED_GOMEZ_Y_TIBURCIO_SANCHEZ_DE_LA_BARQUERA": {
+        "min": 0,
+        "max": 0.8,
+        "delegacion": "Benito Juarez",
+        "lat": 19.36679,
+        "lon": -99.18978
+},
+"NICOLAS_SAN_JUAN_Y_ESPERANZA": {
+        "min": 0,
+        "max": 1.5,
+        "delegacion": "Benito Juarez",
+        "lat": 19.4005,
+        "lon": -99.1606
+},
+"UXMAL_Y_ROMERO_DE_TERREROS": {
+        "min": 0.1,
+        "max": 1.3,
+        "delegacion": "Benito Juarez",
+        "lat": 19.39388,
+        "lon": -99.15466
+},
+"CADIZ_NTE_Y_EMPRESA": {
+        "min": 0,
+        "max": 1.1,
+        "delegacion": "Benito Juarez",
+        "lat": 19.37465,
+        "lon": -99.18051
+},
+"PUERTO_DE_MAZATLAN_Y_PUERTO_TOPOLOBAMPO": {
+        "min": 0,
+        "max": 0.6,
+        "delegacion": "Gustavo A Madero",
+        "lat": 19.47879,
+        "lon": -99.08486
+},
+"AV_2_Y_C_3": {
+        "min": 0,
+        "max": 1.8,
+        "delegacion": "Benito Juarez",
+        "lat": 19.39462,
+        "lon": -99.18358
+},
+"AV_3_Y_C_9": {
+        "min": 1,
+        "max": 1.4,
+        "delegacion": "Benito Juarez",
+        "lat": 19.39115,
+        "lon": -99.18307
+},
+"SAN_BORJA_Y_MARTIN_MENDALDE": {
+        "min": 1.5,
+        "max": 2.2,
+        "delegacion": "Benito Juarez",
+        "lat": 19.38491,
+        "lon": -99.16696
+},
+"NUEVA_YORK_Y_ARIZONA": {
+        "min": 1.1,
+        "max": 1.8,
+        "delegacion": "Benito Juarez",
+        "lat": 19.39376,
+        "lon": -99.17806
+},
+"CALZ_SANTA_ANITA_Y_SUR_75": {
+        "min": 0,
+        "max": 0.1,
+        "delegacion": "Iztacalco",
+        "lat": 19.39881,
+        "lon": -99.12772
+},
+"XOCOYOTE_Y_XALOSTOC": {
+        "min": 0.1,
+        "max": 0.6,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.43053,
+        "lon": -99.05458
+},
+"AV_DE_LA_PALMA_Y_GUADALUPE_VICTORIA": {
+        "min": 0,
+        "max": 1.8,
+        "delegacion": "Gustavo A Madero",
+        "lat": 19.55245,
+        "lon": -99.14337
+},
+"JAZMIN_17A": {
+        "min": 0,
+        "max": 0.4,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.4591,
+        "lon": -99.16411
+},
+"2DA_PRIV_DEL_NTE_147_37": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.475176,
+        "lon": -99.201749
+},
+"MINEROS_METALURGICOS_173": {
+        "min": 0.1,
+        "max": 0.9,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.47916,
+        "lon": -99.15263
+},
+"VERBENA_19": {
+        "min": 0,
+        "max": 0.3,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.46096,
+        "lon": -99.16226
+},
+"C_5_162": {
+        "min": 0,
+        "max": 0.8,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.47001,
+        "lon": -99.14532
+},
+"C_5_322": {
+        "min": 0,
+        "max": 0.8,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.47066,
+        "lon": -99.15115
+},
+"1ERA_CDA_JARDIN_8": {
+        "min": 0,
+        "max": 0.3,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.46637,
+        "lon": -99.15895
+},
+"JORULLO_3808": {
+        "min": 0,
+        "max": 0.4,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.46836,
+        "lon": -99.15762
+},
+"C_32_405": {
+        "min": 0,
+        "max": 0.9,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.46873,
+        "lon": -99.14525
+},
+"ANDADOR_6_MZ_26_LT_16": {
+        "min": 0,
+        "max": 0.7,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.48258,
+        "lon": -99.1507
+},
+"C_12": {
+        "min": 0.2,
+        "max": 0.7,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.46697,
+        "lon": -99.14847
+},
+"C_SABINO_4006": {
+        "min": 0,
+        "max": 0.9,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.4698,
+        "lon": -99.15618
+},
+"C_17_27": {
+        "min": 0.1,
+        "max": 0.8,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.47394,
+        "lon": -99.14735
+},
+"TLAXCALTECAS_60_BIS_2": {
+        "min": 0,
+        "max": 0.4,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.46645,
+        "lon": -99.14641
+},
+"ADOLFO_LOPEZ_MATEOS_452": {
+        "min": 0.2,
+        "max": 1,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.47973,
+        "lon": -99.2154
+},
+"NTE_81_222": {
+        "min": 0,
+        "max": 0.8,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.46769,
+        "lon": -99.17855
+},
+"COOK_40": {
+        "min": 0,
+        "max": 0.9,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.47651,
+        "lon": -99.15909
+},
+"EMILIANO_CARRANZA_532": {
+        "min": 0,
+        "max": 0.9,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.48051,
+        "lon": -99.21268
+},
+"C_27_303": {
+        "min": 0,
+        "max": 0.8,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.47836,
+        "lon": -99.15665
+},
+"HUITZILIHUITL_6": {
+        "min": 0,
+        "max": 0.8,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.48764,
+        "lon": -99.19479
+},
+"CUEZALA_88": {
+        "min": 0,
+        "max": 0.7,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.47438,
+        "lon": -99.20729
+},
+"C_13_15": {
+        "min": 0,
+        "max": 0.4,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.47266,
+        "lon": -99.14635
+},
+"MEZTLI_Y_CHIMALPOPOCA": {
+        "min": 0.3,
+        "max": 0.9,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.42643,
+        "lon": -99.05739
+},
+"AV_DEL_TALLER_Y_FERNANDO_IGLESIAS_CALDERON": {
+        "min": 0.2,
+        "max": 0.7,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.41301,
+        "lon": -99.10641
+},
+"BELLAS_ARTES_Y_AGRICULTURA": {
+        "min": 0.3,
+        "max": 0.8,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.42073,
+        "lon": -99.08435
+},
+"CHINA_Y_NTE_168": {
+        "min": 0,
+        "max": 0.5,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.44076,
+        "lon": -99.0907
+},
+"OTE_37_Y_BOULEVARD_PUERTO_AEREO": {
+        "min": 0,
+        "max": 0.1,
+        "delegacion": "Venustiano Carranza",
+        "lat": 19.43781,
+        "lon": -99.08705
+},
+"PROL_CONSULADO_16": {
+        "min": 0,
+        "max": 0.2,
+        "delegacion": "Milpa Alta",
+        "lat": 19.17335,
+        "lon": -99.02996
+},
+"CONSULADO_PARTE_ALTA_SN": {
+        "min": 0,
+        "max": 0.1,
+        "delegacion": "Milpa Alta",
+        "lat": 19.17221,
+        "lon": -99.02785
+},
+"CDA_GUADALUPE_CHAVIRA_1": {
+        "min": 0,
+        "max": 0.2,
+        "delegacion": "Milpa Alta",
+        "lat": 19.17118,
+        "lon": -99.03101
+},
+"LA_PURISMA_SN": {
+        "min": 0,
+        "max": 0.6,
+        "delegacion": "Milpa Alta",
+        "lat": 19.18068,
+        "lon": -99.03484
+},
+"CAMINO_AL_CALVARIO_SN_1": {
+        "min": 0,
+        "max": 0.1,
+        "delegacion": "Milpa Alta",
+        "lat": 19.17814,
+        "lon": -99.03818
+},
+"5_DE_MAYO_12": {
+        "min": 0,
+        "max": 0.1,
+        "delegacion": "Milpa Alta",
+        "lat": 19.17536,
+        "lon": -99.0265
+},
+"CAM_AL_CALVARIO_2": {
+        "min": 0,
+        "max": 0.1,
+        "delegacion": "Milpa Alta",
+        "lat": 19.17636,
+        "lon": -99.03854
+},
+"RETORNO_OAXTEPEC_50": {
+        "min": 0,
+        "max": 0.2,
+        "delegacion": "Milpa Alta",
+        "lat": 19.18145,
+        "lon": -99.02836
+},
+"INSURGENTES_SN_CASA_DE_CULTURA": {
+        "min": 0,
+        "max": 0.3,
+        "delegacion": "Milpa Alta",
+        "lat": 19.17316,
+        "lon": -99.03177
+},
+"CONSTITUCION_2": {
+        "min": 0,
+        "max": 0.2,
+        "delegacion": "Milpa Alta",
+        "lat": 19.17634,
+        "lon": -99.0299
+},
+"DR_BARRAGN_Y_LA_QUEBRADA": {
+        "min": 0,
+        "max": 1.1,
+        "delegacion": "Benito Juarez",
+        "lat": 19.39977,
+        "lon": -99.14717
+},
+"LA_CORUNA_Y_ANDALUCIA": {
+        "min": 0.2,
+        "max": 1.4,
+        "delegacion": "Benito Juarez",
+        "lat": 19.40198,
+        "lon": -99.14119
+},
+"CORRESPONDENCIA_Y_GALICIA": {
+        "min": 0,
+        "max": 1.3,
+        "delegacion": "Benito Juarez",
+        "lat": 19.39261,
+        "lon": -99.14522
+},
+"UXMAL_Y_MATIAS_ROMERO": {
+        "min": 0,
+        "max": 0.7,
+        "delegacion": "Benito Juarez",
+        "lat": 19.37902,
+        "lon": -99.15681
+},
+"SIMON_BOLIVAR_Y_C_MONOSABIO": {
+        "min": 0.2,
+        "max": 1,
+        "delegacion": "Benito Juarez",
+        "lat": 19.38315,
+        "lon": -99.14604
+},
+"AV_SANTIAGO_Y_PEDRO_SANTACILIA": {
+        "min": 0,
+        "max": 1.1,
+        "delegacion": "Benito Juarez",
+        "lat": 19.3915,
+        "lon": -99.13592
+},
+"BRETANA_Y_MONACO": {
+        "min": 0.2,
+        "max": 1.3,
+        "delegacion": "Benito Juarez",
+        "lat": 19.37332,
+        "lon": -99.13835
+},
+"2DA_CDA_XOCHITL_107": {
+        "min": 0,
+        "max": 0.5,
+        "delegacion": "XOCHIMILCO",
+        "lat": 19.23613,
+        "lon": -99.09648
+},
+"ALAMO_Y_C_2": {
+        "min": 0.2,
+        "max": 1,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.46517,
+        "lon": -99.15132
+},
+"TONACATECUTL_Y_TEOLOLE": {
+        "min": 0,
+        "max": 1.2,
+        "delegacion": "Coyoacan",
+        "lat": 19.32264,
+        "lon": -99.14667
+},
+"PTE_116_Y_NTE_35": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.48363,
+        "lon": -99.1567
+},
+"PTE_134_Y_NTE_45": {
+        "min": 0,
+        "max": 0.2,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.49344,
+        "lon": -99.1596
+},
+"AMORES_Y_IGUEL_LAURENT": {
+        "min": 0,
+        "max": 0.3,
+        "delegacion": "Benito Juarez",
+        "lat": 19.37596,
+        "lon": -99.16833
+},
 
 
 
