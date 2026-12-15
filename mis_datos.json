@@ -12532,7 +12532,7 @@
 "AV_PASEO_DE_LA_REFORMA_Y_RIO_TAMESIS": {
         "min": 0,
         "max": 1.1,
-        "delegacion": "Cuahtemoc",
+        "delegacion": "Cuauhtemoc",
         "lat": 19.43093,
         "lon": -99.16036
 },
@@ -12553,21 +12553,21 @@
 "EJE_CENTRAL_LAZARO_CARDENAS_Y_CHIMALPOPOCA": {
         "min": 0,
         "max": 1.5,
-        "delegacion": "Cuahtemoc",
+        "delegacion": "Cuauhtemoc",
         "lat": 19.4223,
         "lon": -99.14302
 },
 "TOLUCA_Y_C_BAJO": {
         "min": 0.1,
         "max": 1,
-        "delegacion": "Cuahtemoc",
+        "delegacion": "Cuauhtemoc",
         "lat": 19.40515,
         "lon": -99.1564
 },
 "C_ANAHUAC_Y_C_TEHUABTEPEC": {
         "min": 0,
         "max": 1.2,
-        "delegacion": "Cuahtemoc",
+        "delegacion": "Cuauhtemoc",
         "lat": 19.40418,
         "lon": -99.16667
 },
@@ -12616,7 +12616,7 @@
 "GERANIO_Y_NOPAL": {
         "min": 0.1,
         "max": 0.8,
-        "delegacion": "Cuahtemoc",
+        "delegacion": "Cuauhtemoc",
         "lat": 19.45764,
         "lon": -99.14979
 },
@@ -12651,7 +12651,7 @@
 "AV_RICARDO_FLORES_MAGON_Y_C_ALLENDE": {
         "min": 0,
         "max": 0.9,
-        "delegacion": "Cuahtemoc",
+        "delegacion": "Cuauhtemoc",
         "lat": 19.44889,
         "lon": -99.13647
 },
