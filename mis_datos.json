@@ -13124,6 +13124,497 @@
         "lat": 19.37596,
         "lon": -99.16833
 },
+"ISABEL_LA_CATOLICA_Y_MANUEL_CABALLERO": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.40902,
+        "lon": -99.13938
+},
+"AV_IGNACIO_ALDAMA_Y_JARDIN_DE_LOS_OLVIDOS": {
+        "min": 0,
+        "max": 1.8,
+        "delegacion": "Iztapalapa",
+        "lat": 19.29387,
+        "lon": -99.07348
+},
+"DR_DURAN_Y_DR_BARRAGAN": {
+        "min": 0,
+        "max": 1.2,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.41209,
+        "lon": -99.14566
+},
+"SIMON_BOLIVAR_Y_ALFREDO_CHAVELO": {
+        "min": 0,
+        "max": 0.9,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.41751,
+        "lon": -99.14079
+},
+"DE_LA_CONSTITUCION_Y_GRAL_FCO_MURGIA": {
+        "min": 1,
+        "max": 2.3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.40232,
+        "lon": -99.181595
+},
+"GENERAL_F_M_LOERA_Y_GENERAL_SOSTENES_ROCHA": {
+        "min": 1,
+        "max": 2.6,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.40728,
+        "lon": -99.19786
+},
+"ISAAC_NEWTON_Y_HEGEL": {
+        "min": 0,
+        "max": 2.2,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.43402,
+        "lon": -99.18801
+},
+"IGNACIO_MANUEL_ALTAMIRANDO_Y_CEDRO": {
+        "min": 0,
+        "max": 0.7,
+        "delegacion": "Iztapalapa",
+        "lat": 19.33118,
+        "lon": -99.04761
+},
+"ALBANILES_119": {
+        "min": 0,
+        "max": 0.4,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.50867,
+        "lon": -99.20205
+},
+"CEDROS_8": {
+        "min": 0,
+        "max": 1.9,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.50814,
+        "lon": -99.20462
+},
+"VILLA_GENERAL_ROCA_Y_VILLA_CANES": {
+        "min": 0,
+        "max": 2.9,
+        "delegacion": "Iztapalapa",
+        "lat": 19.32377,
+        "lon": -99.04142
+},
+"TEJOCOTE_55A": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Azcapotzalco",
+        "lat": 19.49493,
+        "lon": -99.19475
+},
+"MIGUEL_HIDALGO_MZ_1_LT_83": {
+        "min": 0,
+        "max": 0.5,
+        "delegacion": "Iztapalapa",
+        "lat": 19.32547,
+        "lon": -99.0342
+},
+"MIGUEL_LERDO_DE_TEJADA_Y_SEBASTIAN_LERDO_DE_TEJADA": {
+        "min": 0,
+        "max": 0.5,
+        "delegacion": "Iztacalco",
+        "lat": 19.38366,
+        "lon": -99.12028
+},
+"PLAYA_PICHILINGUE_Y_PIE_DE_CUESTA": {
+        "min": 0,
+        "max": 0.6,
+        "delegacion": "Iztacalco",
+        "lat": 19.3775,
+        "lon": -99.13386
+},
+"AV_ZACATEPETL_Y_TORRENTE": {
+        "min": 0,
+        "max": 2.4,
+        "delegacion": "Coyoacan",
+        "lat": 19.30634,
+        "lon": -99.19332
+},
+"MINERIA_Y_PROGRESO": {
+        "min": 0,
+        "max": 1.9,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.40353,
+        "lon": -99.17577
+},
+"J_SIMPSON_Y_AV_CANAL_TEZONTLE": {
+        "min": 0,
+        "max": 0.4,
+        "delegacion": "Iztacalco",
+        "lat": 19.38638,
+        "lon": -99.1037
+},
+"JOSE_MORAN_Y_GRAL_FRANCISCO_RAMIREZ": {
+        "min": 0,
+        "max": 2.6,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.40914,
+        "lon": -99.19267
+},
+"GENERAL_JUAN_CANO_Y_GOBERNADOR_V_GELATI": {
+        "min": 1,
+        "max": 3.5,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.41134,
+        "lon": -99.18553
+},
+"AV_DE_MENDOZA_Y_AV_CORREGIDORES": {
+        "min": 2,
+        "max": 6.2,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.41917,
+        "lon": -99.20817
+},
+"SIERRA_FRIA_Y_CDA_MONTE_ARAT": {
+        "min": 1,
+        "max": 4.3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.41672,
+        "lon": -99.22684
+},
+"CANTIL_Y_CALLE_13": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.4307,
+        "lon": -99.22157
+},
+"AV_TECAMACHALCO_Y_SAN_ISIDRO": {
+        "min": 1,
+        "max": 4.8,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.43307,
+        "lon": -99.21257
+},
+"VICTOR_HUGO_Y_DESCARTES": {
+        "min": 0,
+        "max": 1.6,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.42793,
+        "lon": -99.17609
+},
+"PLAN_DE_AGUA_PRIETA_Y_ELIGIO_ANCONA": {
+        "min": 0,
+        "max": 1.2,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.45416,
+        "lon": -99.16676
+},
+"LAGO_GARDA_Y_LAGO_CONSTANZA": {
+        "min": 0,
+        "max": 1.5,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44991,
+        "lon": -99.18658
+},
+"LAGO_GINEBRA_Y_CALLE_3": {
+        "min": 0,
+        "max": 1.9,
+        "delegacion": "Miguel Hidalgo",
+        "lat": 19.44805,
+        "lon": -99.20258
+},
+"NAUTLA_Y_PINO": {
+        "min": 0,
+        "max": 3.1,
+        "delegacion": "Iztapalapa",
+        "lat": 19.33258,
+        "lon": -99.06812
+},
+"IZTACCIHUATL_Y_MANUEL_ACUNA": {
+        "min": 0,
+        "max": 3.1,
+        "delegacion": "Iztapalapa",
+        "lat": 19.33568,
+        "lon": -99.06829
+},
+"FELIPE_MONTERO_Y_AV_INSURGENTES_EUGENIO_JIRON": {
+        "min": 0,
+        "max": 2.1,
+        "delegacion": "Iztapalapa",
+        "lat": 19.34152,
+        "lon": -99.07391
+},
+"CALLE_SUR_Y_CALLE_PUENTE_DE_ADUANA": {
+        "min": 0,
+        "max": 0.3,
+        "delegacion": "Iztacalco",
+        "lat": 19.38511,
+        "lon": -99.09304
+},
+"AV_SATA_CRUZ_Y_RIO_HONDO": {
+        "min": 0,
+        "max": 3.2,
+        "delegacion": "Iztapalapa",
+        "lat": 19.32855,
+        "lon": -99.06487
+},
+"REY_TLALTECUHTLI_Y_AV_AZTECAS": {
+        "min": 0,
+        "max": 1.6,
+        "delegacion": "Coyoacan",
+        "lat": 19.31316,
+        "lon": -99.16929
+},
+"CUITLAHUAC_Y_PATRICIO_MORLETE_RUIZ": {
+        "min": 0,
+        "max": 1.1,
+        "delegacion": "Iztapalapa",
+        "lat": 19.30339,
+        "lon": -99.06744
+},
+"SIRACURA_Y_CDA_MORELOS": {
+        "min": 0,
+        "max": 1.4,
+        "delegacion": "Iztapalapa",
+        "lat": 19.31981,
+        "lon": -99.09318
+},
+"LESINA_Y_TERCERA_CDA_BAHAMAS": {
+        "min": 0,
+        "max": 2.8,
+        "delegacion": "Iztapalapa",
+        "lat": 19.32363,
+        "lon": -99.09507
+},
+"TECNICOS_MANUALES_Y_TRAMOYISTAS": {
+        "min": 0,
+        "max": 1.3,
+        "delegacion": "Iztapalapa",
+        "lat": 19.31773,
+        "lon": -99.08845
+},
+"NAUTLA_Y_DALIAS": {
+        "min": 0,
+        "max": 2.5,
+        "delegacion": "Iztapalapa",
+        "lat": 19.33425,
+        "lon": -99.07832
+},
+"CATARROJA_Y_VERIN": {
+        "min": 0,
+        "max": 2.1,
+        "delegacion": "Iztapalapa",
+        "lat": 19.32685,
+        "lon": -99.0792
+},
+"AV_SAN_LORENZO_Y_LEBRIJA": {
+        "min": 0,
+        "max": 2,
+        "delegacion": "Iztapalapa",
+        "lat": 19.32252,
+        "lon": -99.07548
+},
+"PINTAPAN_Y_GUACEPIL": {
+        "min": 0,
+        "max": 1.8,
+        "delegacion": "Iztapalapa",
+        "lat": 19.29099,
+        "lon": -99.06591
+},
+"CINEMATOGRAFISTAS_Y_BUGAMBILIA": {
+        "min": 0,
+        "max": 1.5,
+        "delegacion": "Iztapalapa",
+        "lat": 19.31714,
+        "lon": -99.07812
+},
+"ALDAMA_Y_ZACAHUITZCO": {
+        "min": 0,
+        "max": 1.4,
+        "delegacion": "Iztapalapa",
+        "lat": 19.30186,
+        "lon": -99.07102
+},
+"CUAUHTEMOC": {
+        "min": 0,
+        "max": 1.5,
+        "delegacion": "Iztapalapa",
+        "lat": 19.30067,
+        "lon": -99.06995
+},
+"JDN_BUGAMBILICIAS_Y_AV_IGNACIO_ALDAMA": {
+        "min": 0,
+        "max": 1.5,
+        "delegacion": "Iztapalapa",
+        "lat": 19.29716,
+        "lon": -99.07257
+},
+"JUAN_ESCUTIA_E_IGNACIO_ALLENDE": {
+        "min": 0,
+        "max": 2.2,
+        "delegacion": "Iztapalapa",
+        "lat": 19.32455,
+        "lon": -99.03543
+},
+"AV_2_Y_C_39": {
+        "min": 0,
+        "max": 1.1,
+        "delegacion": "Iztapalapa",
+        "lat": 19.34464,
+        "lon": -99.04069
+},
+"LIC_I_RAMOS_PROSLOW_Y_PROF_JESUS_ROMERO_FLORES": {
+        "min": 0,
+        "max": 1.7,
+        "delegacion": "Iztapalapa",
+        "lat": 19.3444,
+        "lon": -99.05846
+},
+"AV_5_DE_MAYO_Y_JERICO": {
+        "min": 0,
+        "max": 1.4,
+        "delegacion": "Iztapalapa",
+        "lat": 19.33983,
+        "lon": -99.06111
+},
+"MORELOS_Y_LIC_BRAULIO_MALDONADO": {
+        "min": 0,
+        "max": 2.5,
+        "delegacion": "Iztapalapa",
+        "lat": 19.32635,
+        "lon": -99.0593
+},
+"EL_VERGEL_Y_MANUEL_GONZALEZ": {
+        "min": 0,
+        "max": 0.5,
+        "delegacion": "Iztapalapa",
+        "lat": 19.33662,
+        "lon": -99.05376
+},
+"AV_PUENTE_RAMIREZ_Y_VICENTE_DAVILA": {
+        "min": 0,
+        "max": 2.2,
+        "delegacion": "Iztapalapa",
+        "lat": 19.33901,
+        "lon": -99.06721
+},
+"MATIAS_RODRIGUEZ_Y_RAFAEL_CURIEL": {
+        "min": 0,
+        "max": 2.2,
+        "delegacion": "Iztapalapa",
+        "lat": 19.34997,
+        "lon": -99.06739
+},
+"CIRCONIO_Y_EUCALIPTO": {
+        "min": 0,
+        "max": 2.3,
+        "delegacion": "Iztapalapa",
+        "lat": 19.34822,
+        "lon": -99.08072
+},
+"MAFAFA_Y_GAMON": {
+        "min": 0,
+        "max": 2.7,
+        "delegacion": "Iztapalapa",
+        "lat": 19.35011,
+        "lon": -99.08447
+},
+"AGUSTIN_MELGAR_Y_TERCERA_CDA_DE_A_MELGAR": {
+        "min": 0,
+        "max": 0.8,
+        "delegacion": "Iztapalapa",
+        "lat": 19.33651,
+        "lon": -99.05013
+},
+"FERROCARRIL_DE_CUERNAVACA_Y_ESPITA": {
+        "min": 0,
+        "max": 1.2,
+        "delegacion": "Tlalpan",
+        "lat": 19.29272,
+        "lon": -99.24017
+},
+"ACANCEH_Y_CANSAHCAB": {
+        "min": 0,
+        "max": 1.1,
+        "delegacion": "Tlalpan",
+        "lat": 19.2899,
+        "lon": -99.23134
+},
+"TULUM_Y_POPOLNA": {
+        "min": 0,
+        "max": 1.9,
+        "delegacion": "Tlalpan",
+        "lat": 19.29431,
+        "lon": -99.22773
+},
+"VILLA_FRUELA_MZ_28C_LT_11_SEC_F": {
+        "min": 0,
+        "max": 2.4,
+        "delegacion": "Iztapalapa",
+        "lat": 19.3222,
+        "lon": -99.03949
+},
+"LA_BARRANCA_Y_LAS_PRADERAS": {
+        "min": 0,
+        "max": 2.9,
+        "delegacion": "Coyoacan",
+        "lat": 19.30734,
+        "lon": -99.18781
+},
+"DOCTOR_JOSE_MARIA_VERTIZ_218": {
+        "min": 0,
+        "max": 0.9,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.41693,
+        "lon": -99.1477
+},
+"DR_J_NAVARRO_63_N3402": {
+        "min": 0,
+        "max": 1.2,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.42063,
+        "lon": -99.1462
+},
+"DR_ARCE_10": {
+        "min": 0,
+        "max": 0.5,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.41313,
+        "lon": -99.14453
+},
+"DR_JOOSE_MARIA_VERTIZ": {
+        "min": 0,
+        "max": 0.9,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.41284,
+        "lon": -99.14879
+},
+"DR_MARTINEZ_DEL_RIO_117": {
+        "min": 0,
+        "max": 0.9,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.41757,
+        "lon": -99.14976
+},
+"JOSE_MARIA_AGREDA_SANCHEZ_Y_TOPACIO": {
+        "min": 0,
+        "max": 0.8,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.41561,
+        "lon": -99.12893
+},
+"DR_LAVIDTA_Y_DR_ANDRADE": {
+        "min": 0,
+        "max": 1.4,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.4237,
+        "lon": -99.14508
+},
+"JUVENTINO_ROSAS_Y_FLORENCIO_CONSTANTINO": {
+        "min": 0,
+        "max": 1.1,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.4585,
+        "lon": -99.13223
+},
+
 
 
 
@@ -14829,6 +15320,7 @@
         "lat": 19.39684081,
         "lon": -99.184797
 }
+
 
 
 
