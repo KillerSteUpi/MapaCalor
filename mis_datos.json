@@ -13638,56 +13638,56 @@
 "LAGO_GARDA_CC_LAGO_TUS": {
         "min": 0,
         "max": 1.5,
-        "delegacion": "Miguel Hidalgo ",
+        "delegacion": "Miguel Hidalgo",
         "lat": 19.44904,
         "lon": -99.18057
 },
 "ADORMIDERA_CC_SAN_JACINTO": {
         "min": 0,
         "max": 1.4,
-        "delegacion": "Miguel Hidalgo ",
+        "delegacion": "Miguel Hidalgo",
         "lat": 19.44971,
         "lon": -99.17019
 },
 "MAR_EGEO_CC_MAR_DE_LA_SONDA": {
         "min": 0,
         "max": 1.2,
-        "delegacion": "Miguel Hidalgo ",
+        "delegacion": "Miguel Hidalgo",
         "lat": 19.45717,
         "lon": -99.17743
 },
 "MADRE_SELVA_CC_MAESTRO_RURAL": {
         "min": 0,
         "max": 1.7,
-        "delegacion": "Miguel Hidalgo ",
+        "delegacion": "Miguel Hidalgo",
         "lat": 19.45014,
         "lon": -99.16845
 },
 "MOLINO_CC_MAR_BALTICO": {
         "min": 0,
         "max": 1.5,
-        "delegacion": "Miguel Hidalgo ",
+        "delegacion": "Miguel Hidalgo",
         "lat": 19.45735,
         "lon": -99.17298
 },
 "LAGUNA_DE_GUZMAN_CC_ATZAYACATL": {
         "min": 0,
         "max": 2,
-        "delegacion": "Miguel Hidalgo ",
+        "delegacion": "Miguel Hidalgo",
         "lat": 19.44118,
         "lon": -99.17131
 },
 "LAGO_CHAPALA_CC_LAGUNA_DEL_CARMEN": {
         "min": 0,
         "max": 2,
-        "delegacion": "Miguel Hidalgo ",
+        "delegacion": "Miguel Hidalgo",
         "lat": 19.44857,
         "lon": -99.17449
 },
 "MAR_DE_JAVA_CC_MAR_EGEO": {
         "min": 0,
         "max": 2,
-        "delegacion": "Miguel Hidalgo ",
+        "delegacion": "Miguel Hidalgo",
         "lat": 19.45498,
         "lon": -99.17428
 },
