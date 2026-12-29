@@ -13614,6 +13614,265 @@
         "lat": 19.4585,
         "lon": -99.13223
 },
+"RIO_TIBER_CC_RIO_NAZAS": {
+        "min": 0,
+        "max": 1.4,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.43106,
+        "lon": -99.16975
+},
+"ATHENAS_CC_ABRAHAM_GONZALEZ": {
+        "min": 0,
+        "max": 1.3,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.43144,
+        "lon": -99.15296
+},
+"SOR_JUANA_INES_DE_LA_CRUZ_CC_NARANJO": {
+        "min": 0,
+        "max": 1.4,
+        "delegacion": "Cuauhtemoc",
+        "lat": 19.44554,
+        "lon": -99.15945
+},
+"LAGO_GARDA_CC_LAGO_TUS": {
+        "min": 0,
+        "max": 1.5,
+        "delegacion": "Miguel Hidalgo ",
+        "lat": 19.44904,
+        "lon": -99.18057
+},
+"ADORMIDERA_CC_SAN_JACINTO": {
+        "min": 0,
+        "max": 1.4,
+        "delegacion": "Miguel Hidalgo ",
+        "lat": 19.44971,
+        "lon": -99.17019
+},
+"MAR_EGEO_CC_MAR_DE_LA_SONDA": {
+        "min": 0,
+        "max": 1.2,
+        "delegacion": "Miguel Hidalgo ",
+        "lat": 19.45717,
+        "lon": -99.17743
+},
+"MADRE_SELVA_CC_MAESTRO_RURAL": {
+        "min": 0,
+        "max": 1.7,
+        "delegacion": "Miguel Hidalgo ",
+        "lat": 19.45014,
+        "lon": -99.16845
+},
+"MOLINO_CC_MAR_BALTICO": {
+        "min": 0,
+        "max": 1.5,
+        "delegacion": "Miguel Hidalgo ",
+        "lat": 19.45735,
+        "lon": -99.17298
+},
+"LAGUNA_DE_GUZMAN_CC_ATZAYACATL": {
+        "min": 0,
+        "max": 2,
+        "delegacion": "Miguel Hidalgo ",
+        "lat": 19.44118,
+        "lon": -99.17131
+},
+"LAGO_CHAPALA_CC_LAGUNA_DEL_CARMEN": {
+        "min": 0,
+        "max": 2,
+        "delegacion": "Miguel Hidalgo ",
+        "lat": 19.44857,
+        "lon": -99.17449
+},
+"MAR_DE_JAVA_CC_MAR_EGEO": {
+        "min": 0,
+        "max": 2,
+        "delegacion": "Miguel Hidalgo ",
+        "lat": 19.45498,
+        "lon": -99.17428
+},
+"GREGORIO_LOPEZ_Y_FUENTE_CC_RALPH_ROEDER": {
+        "min": 0,
+        "max": 1.3,
+        "delegacion": "Benito Juarez",
+        "lat": 19.39071,
+        "lon": -99.13387
+},
+"VALDIVIA_CC_ZACAHUITZCO": {
+        "min": 0.2,
+        "max": 1.5,
+        "delegacion": "Benito Juarez",
+        "lat": 19.37496,
+        "lon": -99.1366
+},
+"JAVIER_SOCORRO_CC_LUIS_G_INCLAN": {
+        "min": 0.6,
+        "max": 1.3,
+        "delegacion": "Benito Juarez",
+        "lat": 19.38854,
+        "lon": -99.13583
+},
+"BENITO_JUAREZ_CC_PRIV_EMILIO_CARRANZA": {
+        "min": 0.7,
+        "max": 1.4,
+        "delegacion": "Benito Juarez",
+        "lat": 19.37089,
+        "lon": -99.13807
+},
+"JESUS_URUETA_CC_HORACIO_NELSON": {
+        "min": 0.4,
+        "max": 1.2,
+        "delegacion": "Benito Juarez",
+        "lat": 19.39379,
+        "lon": -99.13408
+},
+"ALBERT_CC_BERLIN": {
+        "min": 0.4,
+        "max": 1.4,
+        "delegacion": "Benito Juarez",
+        "lat": 19.370486,
+        "lon": -99.140606
+},
+"DAMIANA_CC_FINISACHE": {
+        "min": 0.7,
+        "max": 2,
+        "delegacion": "Iztapalapa",
+        "lat": 19.29143,
+        "lon": -99.06995
+},
+"BRETANA_CC_ORINOCO": {
+        "min": 0.6,
+        "max": 1.5,
+        "delegacion": "Benito Juarez",
+        "lat": 19.37342,
+        "lon": -99.13963
+},
+"AZUCENAS_CC_CLAVELES": {
+        "min": 0.1,
+        "max": 1,
+        "delegacion": "Iztapalapa",
+        "lat": 19.29763,
+        "lon": -99.06463
+},
+"ORQUIDEAS_CC_FLOR_DE_NUBE": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Iztapalapa",
+        "lat": 19.3044,
+        "lon": -99.06555
+},
+"CINE_MEXICANO_CC_TECNICOS_Y_MANUALES": {
+        "min": 0.6,
+        "max": 1.6,
+        "delegacion": "Iztapalapa",
+        "lat": 19.31729,
+        "lon": -99.0882
+},
+"PANTICOSA_CC_BILBAO": {
+        "min": 0.6,
+        "max": 1.6,
+        "delegacion": "Iztapalapa",
+        "lat": 19.32806,
+        "lon": -99.0786
+},
+"JOSE_LOPEZ_PORTILLO_CC_SAUCE": {
+        "min": 0,
+        "max": 5,
+        "delegacion": "Iztapalapa",
+        "lat": 19.32103,
+        "lon": -99.05865
+},
+"NOGAL_CC_BELLAVISTA": {
+        "min": 0,
+        "max": 2.3,
+        "delegacion": "Iztapalapa",
+        "lat": 19.33511,
+        "lon": -99.08738
+},
+"GRANGENO_CC_NAUTLA": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Iztapalapa",
+        "lat": 19.33557,
+        "lon": -99.08155
+},
+"CINEMATOGRAFOS_CC_PEINADORES": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Iztapalapa",
+        "lat": 19.318033,
+        "lon": -99.087263
+},
+"ZINAPECUARIO_Y_BILBAO": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Iztapalapa",
+        "lat": 19.329822,
+        "lon": -99.080998
+},
+"CJON_DE_LA_PERITA_CC_LA_PERITA": {
+        "min": 1,
+        "max": 3,
+        "delegacion": "Magdalena Contreras",
+        "lat": 19.305734,
+        "lon": -99.24452
+},
+"DEL_ROSAL_CC_LA_PERITA": {
+        "min": 0,
+        "max": 2,
+        "delegacion": "Magdalena Contreras",
+        "lat": 19.304754,
+        "lon": -99.24542
+},
+"GUADALUPE_CC_BUENAVISTA": {
+        "min": 0,
+        "max": 4,
+        "delegacion": "Magdalena Contreras",
+        "lat": 19.303252,
+        "lon": -99.248767
+},
+"PRIV_SAN_FRAQNCISCO_CC_SAN_FRANCISCO": {
+        "min": 0,
+        "max": 3,
+        "delegacion": "Magdalena Contreras",
+        "lat": 19.308672,
+        "lon": -99.24228
+},
+"ACANCEH_CC_TIXCANDAL": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Tlalpan",
+        "lat": 19.28913,
+        "lon": -99.24051
+},
+"KANTUNIL_CC_HOMUN": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Tlalpan",
+        "lat": 19.28429,
+        "lon": -99.23596
+},
+"CONTOY_CC_HOCABA": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Tlalpan",
+        "lat": 19.28255,
+        "lon": -99.2205
+},
+"PICHUCALCO_CC_CONKAL": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Tlalpan",
+        "lat": 19.28093,
+        "lon": -99.21664
+},
+"HOCABA_CC_AKIL": {
+        "min": 0,
+        "max": 1,
+        "delegacion": "Tlalpan",
+        "lat": 19.28226,
+        "lon": -99.22192
+},
 
 
 
